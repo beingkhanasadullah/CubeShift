@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 500" width="1280" height="500">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#121826"/><stop offset="1" stop-color="#233b55"/></linearGradient></defs>
+<rect width="1280" height="500" fill="url(#bg)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="64" y="74" font-size="18" letter-spacing="5" fill="#99d7f5">UNITY 6   /   C#</text>
+<text x="58" y="183" font-size="112" font-weight="bold" letter-spacing="-6" fill="#f8fafc">Cube<tspan fill="#ff6241">Shift</tspan></text>
+<text x="66" y="241" font-size="28" fill="#cfdeea">Stay on the track. Find the gap.</text>
+<text x="66" y="338" font-size="17" letter-spacing="3" fill="#99d7f5">LEVEL 01   /   28 OBSTACLES</text>
+<rect x="66" y="362" width="1148" height="95" rx="7" fill="#f3f6fa"/>
+<rect x="1057.7" y="374.6" width="6" height="16.0" fill="#273748"/>
+<rect x="699.1" y="368.2" width="6" height="16.0" fill="#273748"/>
+<rect x="748.5" y="438.6" width="6" height="16.0" fill="#273748"/>
+<rect x="1084.3" y="400.2" width="6" height="16.0" fill="#273748"/>
+<rect x="213.1" y="369.8" width="6" height="16.0" fill="#273748"/>
+<rect x="299.1" y="409.0" width="6" height="16.0" fill="#273748"/>
+<rect x="169.8" y="386.6" width="6" height="16.0" fill="#273748"/>
+<rect x="952.1" y="418.8" width="6" height="34.8" fill="#273748"/>
+<rect x="455.1" y="380.2" width="6" height="16.0" fill="#273748"/>
+<rect x="642.6" y="410.6" width="6" height="16.0" fill="#273748"/>
+<rect x="857.4" y="406.6" width="6" height="16.0" fill="#273748"/>
+<rect x="711.0" y="385.0" width="6" height="16.0" fill="#273748"/>
+<rect x="373.3" y="415.6" width="6" height="34.8" fill="#273748"/>
+<rect x="893.0" y="385.8" width="6" height="16.0" fill="#273748"/>
+<rect x="642.6" y="395.4" width="6" height="16.0" fill="#273748"/>
+<rect x="1149.5" y="395.6" width="6" height="34.8" fill="#273748"/>
+<rect x="469.9" y="393.8" width="6" height="16.0" fill="#273748"/>
+<rect x="1069.5" y="386.6" width="6" height="16.0" fill="#273748"/>
+<rect x="145.4" y="375.4" width="6" height="16.0" fill="#273748"/>
+<rect x="299.1" y="391.4" width="6" height="16.0" fill="#273748"/>
+<rect x="923.2" y="380.2" width="6" height="16.0" fill="#273748"/>
+<rect x="335.4" y="384.2" width="6" height="16.0" fill="#273748"/>
+<rect x="781.6" y="369.8" width="6" height="16.0" fill="#273748"/>
+<rect x="561.7" y="396.4" width="6" height="34.8" fill="#273748"/>
+<rect x="180.3" y="434.4" width="6" height="16.0" fill="#273748"/>
+<rect x="443.3" y="368.2" width="6" height="16.0" fill="#273748"/>
+<rect x="857.4" y="389.0" width="6" height="16.0" fill="#273748"/>
+<rect x="246.2" y="433.0" width="6" height="16.0" fill="#273748"/>
+<rect x="77" y="403" width="12" height="12" fill="#ed4323"/><path stroke="#ed4323" stroke-width="5" stroke-dasharray="7 5" d="M1183 367v85"/>
+<path fill="#90a7bd" d="M612 262l380 89 336-258V70L612 239Z"/>
+<path fill="#eff4fa" d="M612 239l380 90 336-259-380-90Z"/>
+<polygon points="1020,45 1108,65.768 1108,19.768 1020,-1" fill="#364559"/>
+<polygon points="1108,65.768 1145,37.768 1145,-8.232 1108,19.768" fill="#17273b"/>
+<polygon points="1020,-1 1108,19.768 1145,-8.232 1057,-29" fill="#60758b"/>
+<polygon points="947,100 1036,121.00399999999999 1036,75.00399999999999 947,54" fill="#364559"/>
+<polygon points="1036,121.00399999999999 1073,93.00399999999999 1073,47.004 1036,75.00399999999999" fill="#17273b"/>
+<polygon points="947,54 1036,75.00399999999999 1073,47.004 984,26" fill="#60758b"/>
+<polygon points="1134,133 1221,153.532 1221,107.532 1134,87" fill="#364559"/>
+<polygon points="1221,153.532 1258,125.532 1258,79.532 1221,107.532" fill="#17273b"/>
+<polygon points="1134,87 1221,107.532 1258,79.532 1171,59" fill="#60758b"/>
+<polygon points="810,150 902,171.712 902,125.712 810,104" fill="#364559"/>
+<polygon points="902,171.712 939,143.712 939,97.712 902,125.712" fill="#17273b"/>
+<polygon points="810,104 902,125.712 939,97.712 847,76" fill="#60758b"/>
+<polygon points="882,249 951,265.284 951,190.284 882,174" fill="#ff4c27"/>
+<polygon points="951,265.284 988,237.284 988,162.284 951,190.284" fill="#b62515"/>
+<polygon points="882,174 951,190.284 988,162.284 919,146" fill="#ff8861"/>
+</g></svg>
